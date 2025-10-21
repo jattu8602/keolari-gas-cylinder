@@ -1,0 +1,83 @@
+i am making a mobile app in flutter  - your task is to help me over the complete process where ever i stuck you need to help me to get over the errors and we will go together with each other - i have just made the new firebase project and i have added android as app type and got a file google-services.json
+
+
+
+
+
+help me initialize the complete react native project first infact lets go step by step okay to complete this project
+
+
+
+entry - app named - Keolari Gas Cylinder , app icon nice logo of gas animated
+
+
+
+then  when the user opens app   -  it will ask for their mobile number  just ask mobile number (+91 deafult ) - then on next screen   the user will enter the otp ( 4 digit )
+
+for testing enter the mobile number (+91 8602074069      with otp 1234   ) it my number as a tester
+
+
+
+
+
+ the after opt verification  user will be asked for enter his name and location (integrate a map view  + the user just need to turn on his location  our app will automatically detect the location )     ------- make sure if  the user already have name and location in database already then dont show him this page    okay
+
+
+
+you have to apply the session store  until the user logged out okay
+
+
+
+
+
+okay  finally the user will be in the main screen  where he can book the  gas cylinder easily
+
+clicks   on the book now button
+
+
+
+show him a form  with pre filled details  name , mobile number (tick already verified ) , location
+
+
+
+name and location can be editable here  user can temperoraility add new name + new location
+
+he can select the location in map  or either he can turn on his location  it will automatically detect the user current location for this booking           ----------- make sure the  profile saved location wont be affected from this
+
+
+
+
+
+
+
+
+
+btw on going on profile user can change his name and location  permananteley (he can select the location in map  or either he can turn on his location  it will automatically detect the user current location)
+
+
+
+
+
+after booking  user can see  all the bookings in this single page  + book button too so he can book one more gas cylinder using his id
+
+
+
+all the booking will show him       by default show pending state
+
+
+
+as a admin i will convert pending to completed  from firebase for to check  so dont worry about that  it upto on me
+
+
+
+
+
+all the previous data will be shown user to the history page  all the completed  or rejected (admin can reject the booking too if seems fake )
+
+
+
+
+
+
+
+for admin i will be making the next.js website later on but after making this app so admin can know his customers (admin can login in next js using mobile number too ig for better security idk maybe more better options may be there by it the later on part lets dont talk about it now okay )@app/ 

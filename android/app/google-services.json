@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "448484089327",
+    "project_id": "keolari-gas-cylinder",
+    "storage_bucket": "keolari-gas-cylinder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:448484089327:android:82a869cef0cd20b7656a1a",
+        "android_client_info": {
+          "package_name": "com.bharatgas.keolari"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP8N2ntnM2rGMZhyvAlupqdiVqOWoNL04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
